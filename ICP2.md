@@ -48,8 +48,8 @@ and the output is
 * We can adjust the gaps between rows, cloumns, and each grid gaps by using css
 
 
-![](https://github.com/saichandh25/websummer2020/blob/master/ICP2/documentation/grid.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP2/documentation/grid.png)
 ![](https://github.com/saichandh25/websummer2020/blob/master/ICP2/documentation/gridcss.PNG)
-![](https://github.com/saichandh25/websummer2020/blob/master/ICP2/documentation/gridoutput.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP2/documentation/gridoutput.png)
 
 
