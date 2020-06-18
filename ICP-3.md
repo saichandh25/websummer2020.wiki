@@ -1,5 +1,5 @@
-Name: Vandith Thotla
-Class ID: 27
+Name: sai chand patchal
+Class ID: 
 
 # 1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors)a.Build the game of rock paper scissors using JavaScriptb.Abasic UIwill be necessaryc.Hint: You can use a randomnumber generatorand conditional statementsto build the application(by comparing the numbers)
 
