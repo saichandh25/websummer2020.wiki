@@ -1,6 +1,13 @@
 # SAI CHAND PATCHALA
 # CLASS ID 27
 
+## Use Case Description:
+Hangman using JavaScriptBuild the Hangman game using JavaScript. It helps to understand the object-oriented JavaScript along with the basic JavaScript elements.
+To-do List A simple app to maintain a to-do list and mark completed ones using jQuery.
+Hangman using APIIt introduces the useful concept of using APIs.
+## Programming elements:
+JavaScript (OO), jQuery
+
 ## In Class Programming (ICP):1.Hover Image: Look at the image IandImage for reference. When the user mouse hovers on the image, it should change the background of the empty frame with relevant images and text. For example, when the mouse hovered on the first image I, it should change the contents (both background-image and text) of the empty frame, as shown in image II. Code Reference: https://codepen.io/saisrinarne/pen/RwbZdyyNote: We have provided basic (HTML and CSS) code, you need to write JavaScript code
 
 **Answer** Here in task 1 I used the CSS styling agent and javascript 
