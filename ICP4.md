@@ -6,6 +6,15 @@
 **Answer** Here in task 1 I used the CSS styling agent and javascript 
 * javascript is used to add image while hovering the mouse
 * to the alternate text, for no background image and to display the text after the mouse is removed from the image
+**HTML CODE**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task1html.PNG)
+**javascript**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task1js.PNG)
+**CSS**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task1css.PNG)
+**output**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task1output.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task1output2.png)
 
 
 
@@ -16,4 +25,15 @@
 * in java script using the XMLHttpRequest we send the Get request to return the response
 * Using Jquery setting the HTML to the page elements
 * Storing the user information and response 
-
+**HTML**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2html.PNG)
+**Javascript**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2js1.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2js2.PNG)
+**Jquery**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2jquery.PNG)
+**CSS**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2css.PNG)
+**output**
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2output1.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2output2.PNG)
