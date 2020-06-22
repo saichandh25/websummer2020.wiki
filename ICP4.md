@@ -2,8 +2,12 @@
 # CLASS ID 27
 
 ## Use Case Description:
-Hangman using JavaScriptBuild the Hangman game using JavaScript. It helps to understand the object-oriented JavaScript along with the basic JavaScript elements.
-To-do List A simple app to maintain a to-do list and mark completed ones using jQuery.
+Hangman using JavaScriptBuild the Hangman game using JavaScript. 
+It helps to understand the object-oriented JavaScript along with the basic JavaScript elements.
+
+To-do List 
+A simple app to maintain a to-do list and mark completed ones using jQuery.
+
 Hangman using APIIt introduces the useful concept of using APIs.
 ## Programming elements:
 JavaScript (OO), jQuery
