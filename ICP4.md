@@ -30,12 +30,18 @@ JavaScript (OO), jQuery
 
 
 
-## 2.GitHub User Finder:Create an app which makesthe calltotheGitHubAPI (https://api.github.com/) and displays the following user's account details when any usersearchedbyusername•Name of the user•The ID of the user•Profilepicture•Link totheuser'saccount
+## 2.GitHub User Finder: Create an app which makes the calltotheGitHubAPI (https://api.github.com/) and displays the following user's account details when any usersearchedbyusername•Name of the user•The ID of the user•Profilepicture•Link to the user's account
 
-**Answer** here using the javascript,jquery,html and css styling I developed the web page
-* in java script using the XMLHttpRequest we send the Get request to return the response
-* Using Jquery setting the HTML to the page elements
-* Storing the user information and response 
+**Answer** 
+As per the given requirement, I have worked on creating aa webpage using HTML, CSS, javascript, jquery.
+I have used ajax call for HTTP get request. Passing the URL as input with username concatenating to URL.  Now the rest API call looks for the requested URL with the given username and responds back as a JSON data. 
+
+I am using the JSON object to get the defined values in the web page as name, URL, repository, id.
+
+In Addition to this, I have also created and provided the ability to perform two ways of data retrieval either by event or manual button. 
+Using javascript I have identified the event and performing validation for the empty username check. 
+
+
 **HTML**
 ![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2html.PNG)
 **Javascript**
