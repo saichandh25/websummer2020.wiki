@@ -54,5 +54,5 @@ Using javascript I have identified the event and performing validation for the e
 **CSS**
 ![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2css.PNG)
 **output**
-![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2output1.PNG)
-![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2output2.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/2.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/3.PNG)
