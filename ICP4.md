@@ -47,6 +47,8 @@ Using javascript I have identified the event and performing validation for the e
 **Javascript**
 ![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/js1.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/js2.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/js3.PNG)
+
 **Jquery**
 ![](https://github.com/saichandh25/websummer2020/blob/master/ICP4/Documentation/task2jquery.PNG)
 **CSS**
