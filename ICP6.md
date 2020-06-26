@@ -3,17 +3,24 @@
 **Wikipedia Viewer:**  A sample webpage which will extract data from Wikipedia and display it to the user based on the request with the help of REST calls
 
 **Programming elements:**
-Angular(routers, services, HTTPand RESTfulAPIs)
+Angular(routers, services, HTTP and RESTfulAPIs)
 
 **Source Code:**
 https://umkc.box.com/s/cmh40z248ddutkfedrhtpsvefxn9tt33In Class Programming 
 
 
-**(ICP):There is no limit on details and creativity.**
+**(ICP): There is no limit on details and creativity.**
 **You can add as many details as you can and create an attractive and interactive web page.**
 
 1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
-2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API)If possible, combine both the APIs in a single application. (Given starter code has both together. Change the UI if you are going to use thiscode)
+2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API)If possible, combine both the APIs in a single application. (Given starter code has both together. Change the UI if you are going to use this code)
+
+**Approach:**
+
+1) created an angular component using the ng new command 
+2) Requested the API's from the EDMAM and FourSquare for recipe formula and location respectively using HTTP client request
+3) With the help of data binding, we together them and represented the result
+
 
 ![](https://github.com/saichandh25/websummer2020/blob/master/ICP6/Documentation/1.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/ICP6/Documentation/2.PNG)
