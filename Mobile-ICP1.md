@@ -23,5 +23,18 @@ d.Create the 'LOGOUT' buttonin welcome screen
 
 e.When clicked on 'LOGOUT' button, the screen should navigate to login screen
 
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/5.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/6.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/7.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/8.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/9.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/10.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/11.PNG)
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/1.PNG)
-![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/1.PNG)
+
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/2.PNG)
+
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/3.PNG)
+
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile1/Documentation/4.PNG)
