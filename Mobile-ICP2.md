@@ -16,10 +16,15 @@ here I Used Image, Button, Spinner, Checkbox, Radio Views and Relative/Linear La
 
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/6.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/7.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/8.PNG)
+![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/9.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/11.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/12.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/13.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/1.PNG)
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/2.PNG)
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/3.PNG)
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile2/Documentation/4.PNG)
