@@ -11,6 +11,8 @@ The main activity should look as below (make suitable changes for pizza ordering
 Add two more options for the toppings. Create the 'ORDER' and 'SUMMARY' buttons besideto each other.
 When clicked on 'Review' button, the summary should display in a new activity in a List Viewe.When clicked on 'GO TO ORDER' button, the screen should navigate back to order screenf.When clicked on 'ORDER' button, an option to send an email with the summary of the order should be displayed as follows
 here I Used Image, Button, Spinner, Checkbox, Radio Views and Relative/Linear Layouts for completing the task. And include appropriate icon for the app
+
+
 initially declared the prices of each.
 created a check box to select the available items
 review the summary of items 
