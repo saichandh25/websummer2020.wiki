@@ -16,12 +16,26 @@
 
 4 Modify the StorageActivityclass to store and display the stored text
 
+here the code for manifesto
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/11.PNG)
+
+here is the code for camera component
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/12.PNG)
+
+here is location component code
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/13.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/14.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/15.PNG)
+
+here is main page code
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/16.PNG)
+
+here is the code storing the text data
+
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/17.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/18.PNG)
 ![](https://github.com/saichandh25/websummer2020/blob/master/Mobile4/Document/1.PNG)
